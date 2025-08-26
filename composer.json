@@ -1,0 +1,21 @@
+{
+  "name": "test/slider",
+  "description": "Test task: PHP slider page with JSON source",
+  "type": "project",
+  "require": {
+    "php": ">=7.4",
+    "guzzlehttp/guzzle": "^7.8"
+  },
+  "autoload": {
+    "psr-4": {
+      "App\\": "app/"
+    }
+  },
+  "config": {
+    "optimize-autoloader": true,
+    "sort-packages": true
+  },
+  "minimum-stability": "stable",
+  "prefer-stable": true
+}
+
